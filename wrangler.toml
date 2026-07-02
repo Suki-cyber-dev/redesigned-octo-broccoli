@@ -1,0 +1,11 @@
+name = "magnet-vault"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-01-01"
+
+# Set these secrets with:
+#   wrangler pages secret put AIRTABLE_TOKEN
+#   wrangler pages secret put AIRTABLE_BASE_ID
+#   wrangler pages secret put AIRTABLE_TABLE
+#
+# Or configure them in the Cloudflare Pages dashboard
+# under Settings → Environment variables.

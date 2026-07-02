@@ -1,0 +1,3 @@
+# SPA fallback — /api/* served by Pages Functions, everything else = React app
+/api/*  /api/:splat  200
+/*      /index.html  200

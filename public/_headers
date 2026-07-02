@@ -1,0 +1,7 @@
+# Allow any origin to hit the API (needed so a bookmarklet running on
+# an arbitrary page can POST to /api/links without a CORS error).
+/api/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, POST, DELETE, OPTIONS
+  Access-Control-Allow-Headers: Content-Type
+  Access-Control-Max-Age: 86400
